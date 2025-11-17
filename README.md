@@ -1,6 +1,6 @@
 # 📘 Student Management React Application
 
-This project is a simple ReactJS application built as part of an entry-level React assignment.  
+This project is a simple ReactJS application .
 It demonstrates core React fundamentals including components, state management, form handling, list rendering, and CRUD operations.
 
 ---
